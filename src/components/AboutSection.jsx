@@ -3,12 +3,13 @@ import { cn } from "@/lib/utils";
 export const AboutSection = () => {
         const skills = [
         { name: "Data Analysis", level: 5 },
-        { name: "Machine Learning", level: 4 },
+        { name: "Campaign Strategy", level: 5 },
+        { name: "Content Creation", level: 5 },
         { name: "Data Visualization", level: 5 },
+        { name: "Machine Learning", level: 4 },
         { name: "Python", level: 4 },
         { name: "SQL", level: 5 },
-        { name: "Tableau", level: 3 },
-        { name: "+ More" , level: 5 }
+        { name: "Tableau", level: 3 }
     ];
 
     {/* Skill bar */}
@@ -74,17 +75,17 @@ export const AboutSection = () => {
 
                         <div className="text-xs text-muted-foreground space-y-4">
                             <p>
-                                Emily is a dynamic, results-driven data scientist with a background in marketing. She excels at uncovering hidden insights 
-                                and transforming data into actionable strategies.                        
+                                Emily is a dynamic, data-driven marketer with strong technical expertise. She excels at uncovering hidden insights, 
+                                optimizing performance, and transforming strategy into measurable results.                        
                             </p>
 
                             <p>
-                                Alongside her analytical skills, she is building a strong foundation in data engineering fundamentals to ensure reliable, clean,
-                                and scalable data infrastructure.                  
+                                She is building a strong foundation in data analysis to ensure insights are reliable, clean,
+                                and scalable for driving growth.                
                             </p>
 
                             <p>
-                                Currently, she&apos;s a Marketing Ops Analyst at Central Computers, focused on process optimization and analytics.
+                                Currently, she&apos;s a GTM Intern at an AI startup, focused on GTM execution, process optimization, and analytics.
                             </p>
 
                             <p>

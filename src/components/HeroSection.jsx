@@ -13,7 +13,7 @@ export const HeroSection = () => {
                     <span className="text-gradient text-glow ml-2 opacity-0 animate-fade-in-delay-3 drop-shadow-custom-dark"> Emily</span>
                 </h1>
                 <p className="text-lg font-press text-muted-foreground max-w-2xl mx-auto opacity-0 animate-fade-in-delay-4">
-                    Data Scientist
+                    Product Marketing & GTM Strategist
                 </p>
 
                 <div className="pt-4 opacity-0 animate-fade-in-delay-5">

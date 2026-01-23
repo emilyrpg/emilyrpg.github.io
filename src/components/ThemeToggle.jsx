@@ -100,7 +100,7 @@ export const ThemeToggle = ({ inline = false }) => {
             }
         };
         window.addEventListener("storage", onStorage);
-
+//when they exit out of the page it should forget the stored memory
         return () => {
             clearTimeout(timerId);
             window.removeEventListener("storage", onStorage);
